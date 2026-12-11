@@ -1,0 +1,4 @@
+interface:
+  display_name: "NYDPBL mindmap"
+  short_description: "根据 PBL 案例和板书制作七主题、单张完整画布的原生 XMind 导图"
+  default_prompt: "使用 $nydpbl-mindmap，根据案例和板书制作单张完整、七部分 XMind 思维导图，重点展开并保留关键关系箭头。"
